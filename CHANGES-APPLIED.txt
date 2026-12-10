@@ -1,0 +1,42 @@
+PATIL ONSITE FUEL — ACCOUNTING CALCULATION UPDATE
+
+MAIN FILE UPDATED: index.html
+
+1. FINAL TALLY
+   Final Tally = Cash + Online + Other Expenses + Credit (Udhaari Sales)
+   Credit Received is NOT added again.
+
+2. DIFF
+   Diff = Diesel Sales - Cash - Online - Credit
+   Other Expenses and Credit Received are NOT included in Diff.
+
+3. SAMPLE VALIDATION (09-12-2026)
+   Cash           Rs.  1,600.00
+   Online         Rs. 24,300.00
+   Other Expenses Rs.  2,200.00
+   Credit         Rs.  5,200.00
+   Final Tally    Rs. 33,300.00
+   Credit Recd    Rs. 25,000.00 (tracked separately; not added again)
+
+   Diesel Sales   Rs. 33,016.13
+   Diff = 33,016.13 - 1,600 - 24,300 - 5,200
+        = Rs. 1,916.13
+
+4. WHERE THE UPDATED VALUE APPEARS
+   - Dashboard daily Final Tally card
+   - Dashboard monthly Final Tally card
+   - Daily and Monthly accounting reports and totals
+   - Excel export: Daily Accounting and Monthly Summary
+
+5. OTHER NOTES
+   - Total collection remains Cash + Online.
+   - Other Expenses are added to Final Tally, not subtracted.
+   - Credit Received remains a separate tracking field.
+
+Replace the old project files with the files in this ZIP before redeploying.
+
+
+LOGO UPDATE
+- Added the supplied square PATIL ONSITE FUEL logo to assets/patil-onsite-fuel-logo.png.
+- Added the logo to the website header and configured it as the browser favicon.
+- Keep the assets folder beside index.html when deploying.
